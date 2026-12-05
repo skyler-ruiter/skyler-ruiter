@@ -1,6 +1,6 @@
 ## Skyler Ruiter
 
-:mortar_board: **PhD Student at Indiana University Bloomington**
+:mortar_board: **PhD Candidate at Indiana University Bloomington**
 * Pursuing a PhD in Intelligent Systems Engineering
 * **Minor**: Computer Science 
 * **Undergraduate**: BS Computer Science at Grand Valley State University, MI
